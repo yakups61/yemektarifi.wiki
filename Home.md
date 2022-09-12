@@ -68,7 +68,8 @@
         <li>Oda sıcaklığında dinlendirdikten sonra en az 8 saat, tercihen 1 gün dinlendirin. Yağlı kağıdını da çıkarıp
             dilimleyerek servis edin. Üzerine çikolata sosu ya da meyve sosu da gezdirebilirsiniz. Afiyet olsun!</li>
     </ol>
-
+ <img src="https://cdn.yemek.com/mncrop/940/625/uploads/2018/09/san-sebastian-site-buyuk.jpg" width="300"
+        height="150">
 
 </body>
 
